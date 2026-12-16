@@ -1,6 +1,6 @@
 # Maintaining your website
 
-Your photos are in assets/ with these names: profile.jpeg, modelling.png, labwork.png, fieldwork.jpeg. Upload your CV as assets/Halfhill_Jane_CV2026.pdf. The placeholders disappear automatically when the files exist.
+Your photos are in assets/ with these names: profile.jpeg, modelling.png, labwork.png, IMG_3394.jpeg. Upload your CV as assets/Halfhill_Jane_CV2026.pdf. The placeholders disappear automatically when the files exist.
 
 Edit data/updates.json to add news. Replace the empty array with entries like the example below (fictional template, not published):
 
