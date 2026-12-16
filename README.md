@@ -1,1 +1,1 @@
-# janehalfhill-gif.github.io
+# janehalfhill.github.io
